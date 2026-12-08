@@ -49,11 +49,7 @@ Computer Science student at VIT Vellore, originally from **Varanasi**. I care ab
  
 <br /><br />
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abanzubair&bg_color=0B1026&color=FFD6E7&line=B18CFF&point=FFD6E7&area=true&area_color=B18CFF&hide_border=true&radius=12&custom_title=Contributions" width="100%" alt="Contribution graph" />
- 
-<br /><br />
- 
-<sub><i>Have an idea, a project, or a good comic recommendation? Say hi.</i></sub>
+<sub><i>Have an idea, a project, or a good anime recommendation? Say hi.</i></sub>
  
 <img src="./footer.svg" width="100%" alt="" />
  
