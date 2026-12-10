@@ -51,7 +51,7 @@ Computer Science student at VIT Vellore, originally from **Varanasi**. I care ab
  
 <sub><i>Have an idea, a project, or a good anime recommendation? Say hi.</i></sub>
  
-<img src="./footer.svg" width="100%" alt="" />
+<img src="./footer.png" width="100%" alt="" />
  
 </div>
  
